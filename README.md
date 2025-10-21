@@ -1,1 +1,2 @@
 # Diferenciaci-n-econ-mica-de-los-cultivos-industriales
+Los cultivos industriales iniciaban en la Argentina una era que requería su base técnica apropiada para alcanzar el mercado interior. Y esta base no era otra que el camino. Pero el camino suponía la existencia del motor a explosión y en consecuencia del petróleo. La incorporación al país de estos nuevos recursos técnicos ni se realizó en forma serena ni este aspecto constituyó una excepción en las formas ya habituales de la exportación de capital.
